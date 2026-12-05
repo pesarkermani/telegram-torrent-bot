@@ -1,0 +1,4 @@
+aiohttp>=3.9
+python-telegram-bot>=21.0
+libtorrent>=2.0
+python-dotenv>=1.0
